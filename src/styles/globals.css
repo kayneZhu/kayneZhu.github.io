@@ -76,3 +76,24 @@
     }
   }
 }
+
+@keyframes news-letter-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-0.4em);
+  }
+}
+
+.news-letter {
+  display: inline-block;
+  animation: news-letter-bounce 0.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-letter {
+    animation: none;
+  }
+}

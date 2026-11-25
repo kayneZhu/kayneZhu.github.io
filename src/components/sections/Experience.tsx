@@ -10,7 +10,7 @@ function PersonCredit({ person, leading }: { person: Person; leading: boolean })
         <a
           href={person.url}
           target="_blank"
-          rel="noreferrer"
+          rel="noopener"
           className="underline underline-offset-4 transition-colors hover:text-foreground"
         >
           {person.name}
@@ -20,6 +20,36 @@ function PersonCredit({ person, leading }: { person: Person; leading: boolean })
       )}
       {person.affiliation !== undefined ? `, ${person.affiliation}` : null}
     </span>
+  );
+}
+
+function ExperienceSummary({ summary }: { summary: ExperienceItem["summary"] }) {
+  if (typeof summary === "string") {
+    return <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{summary}</p>;
+  }
+
+  return (
+    <div className="mt-2 space-y-2">
+      {summary.map((paragraph, paragraphIndex) => (
+        <p key={paragraphIndex} className="text-sm leading-relaxed text-muted-foreground">
+          {paragraph.map((run, runIndex) =>
+            typeof run === "string" ? (
+              <span key={runIndex}>{run}</span>
+            ) : (
+              <a
+                key={runIndex}
+                href={run.url}
+                target="_blank"
+                rel="noopener"
+                className="underline underline-offset-4 transition-colors hover:text-foreground"
+              >
+                {run.name}
+              </a>
+            ),
+          )}
+        </p>
+      ))}
+    </div>
   );
 }
 
@@ -33,7 +63,7 @@ function ExperienceEntry({ item }: { item: ExperienceItem }) {
           <PersonCredit person={item.person} leading={item.employer !== ""} />
         ) : null}
       </p>
-      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.summary}</p>
+      <ExperienceSummary summary={item.summary} />
     </div>
   );
 }

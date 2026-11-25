@@ -82,6 +82,34 @@ export function Biography() {
             {siteConfig.about.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
+            <p className="rounded-md bg-muted px-3 py-2">
+              <span
+                className="mr-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground"
+                aria-label={siteConfig.news.label}
+              >
+                {Array.from(siteConfig.news.label).map((letter, index) => (
+                  <span
+                    key={`${letter}-${index}`}
+                    aria-hidden="true"
+                    className="news-letter"
+                    style={{ animationDelay: `${index * 0.12}s` }}
+                  >
+                    {letter}
+                  </span>
+                ))}
+              </span>
+              <span className="text-sm italic">
+                {siteConfig.news.body}{" "}
+                <a
+                  href={siteConfig.news.href}
+                  target="_blank"
+                  rel="noopener"
+                  className="underline underline-offset-4 transition-colors hover:text-foreground"
+                >
+                  {siteConfig.news.linkLabel}
+                </a>
+              </span>
+            </p>
           </div>
 
           <div className="mt-10 grid gap-8 sm:grid-cols-2">

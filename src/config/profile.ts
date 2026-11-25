@@ -11,12 +11,19 @@ export interface Person {
   readonly affiliation?: string;
 }
 
+export interface PersonLink {
+  readonly name: string;
+  readonly url: string;
+}
+
+export type ExperienceRun = string | PersonLink;
+
 export interface ExperienceItem {
   readonly title: string;
   readonly employer: string;
   readonly period: string;
   readonly location: string;
-  readonly summary: string;
+  readonly summary: string | readonly (readonly ExperienceRun[])[];
   readonly person?: Person;
 }
 
@@ -45,7 +52,7 @@ export interface Profile {
 export const profile: Profile = {
   interests: [
     "Reinforcement Learning for LLM Reasoning & Post-Training",
-    "Self-Improving and Continual-Learning Agents",
+    "LLM agents for circuit and hardware design",
     "Reliable AI Agents for Software Engineering",
     "Evaluation, Monitoring & Oversight of AI Systems",
   ],
@@ -68,8 +75,16 @@ export const profile: Profile = {
       period: "Mar 2026 – Present",
       location: "",
       person: { role: "Advisor", name: "Tailin Wu", url: "https://tailin.org/" },
-      summary:
-        "Built agents that get better by rewriting their own skill files after each task, with no fine-tuning involved. Tested on coding, terminal, and instruction-following benchmarks.",
+      summary: [
+        [
+          "OpenPE: collaborating with ",
+          { name: "Xiao Yang", url: "https://fleaxiao.github.io/" },
+          " on an AI-native design studio for power electronics, where LLM agents edit native schematics and PCBs through scoped EDA tools.",
+        ],
+        [
+          "OvOSkills: Built agents that get better by rewriting their own skill files after each task, with no fine-tuning involved. Tested on coding, terminal, and instruction-following benchmarks.",
+        ],
+      ],
     },
     {
       title: "Research Assistant",
