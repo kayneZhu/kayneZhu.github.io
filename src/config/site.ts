@@ -38,7 +38,7 @@ export const siteConfig: SiteConfig = {
   ],
   news: {
     label: "NEWS",
-    body: "I am currently working on OpenPE, an AI-native design studio for power electronics in which LLM agents edit native schematics and PCBs through scoped EDA tools.",
+    body: "We just open sourced OpenPE, an AI-native design studio for power electronics in which LLM agents edit native schematics and PCBs through scoped EDA tools.",
     linkLabel: "Check it out!",
     href: "https://open-power-electronics.github.io/",
   },
