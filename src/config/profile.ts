@@ -52,8 +52,8 @@ export interface Profile {
 export const profile: Profile = {
   interests: [
     "Reinforcement Learning for LLM Reasoning & Post-Training",
-    "LLM agents for circuit and hardware design",
-    "Reliable AI Agents for Software Engineering",
+    "Self-Improving and Continual-Learning Agents",
+    "Reliable AI Agents for Software/Hardware Engineering",
     "Evaluation, Monitoring & Oversight of AI Systems",
   ],
   education: [
