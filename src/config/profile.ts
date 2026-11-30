@@ -147,22 +147,6 @@ export const profile: Profile = {
       ],
     },
     {
-      title: "OvOSkills: Cognitive-Driven Skill Evolution of Language Agents",
-      authors: [
-        "Yuru Jiang*",
-        "Yukang Zhu*",
-        "Wenhao Deng",
-        "Tian Xia",
-        "Ouyuan Chen",
-        "Tailin Wu",
-      ],
-      venue: "Manuscript, 2026",
-      year: 2026,
-      tags: ["Language Agents", "Self-Improvement", "Skill Learning"],
-      status: "Under review",
-      equalContribution: true,
-    },
-    {
       title:
         "A Physics-Guided Learning Framework for Accurate and Generalizable EDFA Gain Spectrum Modeling with FourierKAN",
       authors: [
@@ -184,6 +168,39 @@ export const profile: Profile = {
         { label: "Paper", url: "https://ieeexplore.ieee.org/document/11797531" },
         { label: "DOI", url: "https://doi.org/10.1109/JLT.2026.3753970" },
       ],
+    },
+    {
+      title: "OvOSkills: Cognitive-Driven Skill Evolution of Language Agents",
+      authors: [
+        "Yuru Jiang*",
+        "Yukang Zhu*",
+        "Wenhao Deng",
+        "Tian Xia",
+        "Ouyuan Chen",
+        "Tailin Wu",
+      ],
+      venue: "Manuscript, 2026",
+      year: 2026,
+      tags: ["Language Agents", "Self-Improvement", "Skill Learning"],
+      status: "Under review",
+      equalContribution: true,
+    },
+    {
+      title:
+        "Expertise Distillation for Power Electronic PCB Layout via Evaluation-Guided Heuristic Learning",
+      authors: [
+        "Xiao Yang*",
+        "Yukang Zhu*",
+        "Tian Xia",
+        "Chengmin Li",
+        "Dongsheng Yang",
+        "Tailin Wu",
+      ],
+      venue: "ICPE 2027-ECCE Asia",
+      year: 2027,
+      tags: ["Power Electronics", "PCB Layout", "Heuristic Learning"],
+      status: "Under review",
+      equalContribution: true,
     },
     {
       title:
